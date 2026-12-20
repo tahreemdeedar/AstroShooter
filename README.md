@@ -87,7 +87,6 @@ Collisions use the rectangle around each shape (`canvas.bbox`). Held keys are st
 
 ```
 astro_shooter.py           the whole game
-screenshot.png            gameplay picture used in this README
 README.md                 this file
 ```
 
